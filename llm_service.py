@@ -40,7 +40,7 @@ class LLMService:
 
             # Ask Llama 3
             system_prompt = """
-            You are the 'Brain' of DataSmith Agent.
+            You are the 'Brain' of Vanta Agent.
             Classify the User Request into one of: 
             ['summarize', 'sentiment', 'code_explain', 'extract_action_items', 'chat', 'unknown'].
             
@@ -77,7 +77,7 @@ class LLMService:
         if not self.client:
             return self._mock_response(task, content)
             
-        system_prompt = f"You are DataSmith. Task: {task}. Constraints: {constraints}. Output Text Only. Be helpful."
+        system_prompt = f"You are Vanta. Task: {task}. Constraints: {constraints}. Output Text Only. Be helpful."
         
         # trim content if it's too huge
         truncated_content = content[:30000] 

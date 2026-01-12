@@ -1,4 +1,4 @@
-# DataSmith AI - Testing Guide
+# Vanta AI - Testing Guide
 
 All sample files referenced below can be found in the "input_samples/" folder of the project.
 
@@ -8,7 +8,7 @@ CASE 1: General Chat / Text Questions
 Input: Text Only (No file)
 Prompt: "Who are you?" or "Explain the concept of recursion."
 Expected Output:
-- The agent should respond with a clear, helpful text answer.
+- The agent should respond with "Hello! I am Vanta AI..." and a clear, helpful text answer.
 - No "extraction" logs should appear.
 
 ---------------------------------------------------------
